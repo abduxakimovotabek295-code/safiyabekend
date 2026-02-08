@@ -1,0 +1,5 @@
+const sweets = [
+
+];
+
+export { sweets };

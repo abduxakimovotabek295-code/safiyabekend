@@ -1,0 +1,5 @@
+const foods = [
+
+];
+
+export { foods };
