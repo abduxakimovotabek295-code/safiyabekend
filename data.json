@@ -1,4 +1,41 @@
 {
+  "foods": [
+    {
+      "id": 1770480131028,
+      "name": "palov",
+      "img": "https://imageproxy.wolt.com/assets/68ec81e0fc392c8813ee942c",
+      "price": "1 kg 45 ming",
+      "description": ""
+    },
+    {
+      "id": 1770480199694,
+      "name": "norin",
+      "img": "https://www.centralasia-travel.com/uploads/gallery/1226/naryn-01.jpg",
+      "price": 156000,
+      "description": ""
+    },
+    {
+      "id": 1770480253947,
+      "name": "sho'rva",
+      "img": "https://i.ytimg.com/vi/K8rod3yyT58/maxresdefault.jpg",
+      "price": "30 ming",
+      "description": ""
+    },
+    {
+      "id": 1770480551436,
+      "name": "Halim",
+      "img": "https://avatars.mds.yandex.net/get-altay/9822373/2a00000192b075b78a7670546472c82e063d/XXL_height",
+      "price": "35 ming",
+      "description": ""
+    },
+    {
+      "id": 1770480596509,
+      "name": "Manti",
+      "img": "https://i.pinimg.com/originals/ff/98/a0/ff98a0c38bcc2a95e66f62ae6166860a.jpg",
+      "price": 15000,
+      "description": ""
+    }
+  ],
   "sweets": [
     {
       "id": 1770479243196,
@@ -53,63 +90,24 @@
       "id": 1770479932731,
       "name": "San-Sebastian",
       "img": "https://avatars.mds.yandex.net/get-vthumb/3070187/c6b65ec69de62a68129bb867d49b6ae3/564x318_1",
-      "price": "1 bo'lagi 45 ming",
-      "description": ""
-    },
-    {
-      "id": 1770480011932,
-      "name": "Meringa ruleti",
-      "img": "https://i.ytimg.com/vi/0ZCbieXNOSI/maxresdefault.jpg",
-      "price": "35 ming",
-      "description": ""
-    }
-  ],
-  "foods": [
-    {
-      "id": 1770480131028,
-      "name": "palov",
-      "img": "https://imageproxy.wolt.com/assets/68ec81e0fc392c8813ee942c",
-      "price": "1 kg 45 ming",
-      "description": ""
-    },
-    {
-      "id": 1770480199694,
-      "name": "norin",
-      "img": "https://www.centralasia-travel.com/uploads/gallery/1226/naryn-01.jpg",
-      "price": "1 kg 85 ming",
-      "description": ""
-    },
-    {
-      "id": 1770480253947,
-      "name": "sho'rva",
-      "img": "https://i.ytimg.com/vi/K8rod3yyT58/maxresdefault.jpg",
-      "price": "30 ming",
-      "description": ""
-    },
-    {
-      "id": 1770480551436,
-      "name": "Halim",
-      "img": "https://avatars.mds.yandex.net/get-altay/9822373/2a00000192b075b78a7670546472c82e063d/XXL_height",
-      "price": "35 ming",
-      "description": ""
-    },
-    {
-      "id": 1770480596509,
-      "name": "Manti",
-      "img": "https://i.pinimg.com/originals/ff/98/a0/ff98a0c38bcc2a95e66f62ae6166860a.jpg",
-      "price": "15 ming",
+      "price": 100,
       "description": ""
     }
   ],
   "drinks": [
     {
-      "id": 1770480720409,
-      "name": "limon sharbati",
-      "img": "https://www.olay.com.tr/wp-content/uploads/2021/03/blog-lemonjuice.jpg",
-      "price": "15 ming",
+      "id": 1770547601924,
+      "name": "Fanta",
+      "img": "https://darwin-wine.ru/data/images/catalog/17184221-e981-11ed-8145-509a4c59ad30/-7.jpg",
+      "price": 7000,
+      "description": ""
+    },
+    {
+      "id": 1770552516889,
+      "name": "Pepsi",
+      "img": "https://media.komus.ru/medias/sys_master/product-images/product-images/hdd/he3/13740576243742/2097677-1-400Wx400H.jpg",
+      "price": 15,
       "description": ""
     }
-  ],
-  "snack": [],
-  "fast food": []
+  ]
 }
